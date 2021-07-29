@@ -1,1 +1,1 @@
-<link to poster will be posted here>
+[Here](https://drive.google.com/file/d/1Aiu2rO4gOV9ipPaTe1RAgiYbqsgMWSmk/view) one can find the poster created at the end of the internship in summer 2021.
